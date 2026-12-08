@@ -1,504 +1,1181 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>  
-  <meta charset="UTF-8" />  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
-  <meta name="description" content="powered by lord joel" />  
-  <title>JOEL XMD BOT DEPLOYMENTS SITE</title>  
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet" />  
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />  
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary Meta Tags -->
+  <title>JOEL XMD BOT DEPLOYMENTS SITE</title>
+  <meta name="title" content="JOEL XMD BOT DEPLOYMENTS SITE" />
+  <meta name="description" content="Deploy JOEL XMD WhatsApp Bot effortlessly on Heroku, Render, Railway, Koyeb, Glitch, Codespaces, Replit, or Docker/VPS. Powered by Lord Joel." />
+  <meta name="keywords" content="JOEL XMD, JOEL MD, WhatsApp Bot, Bot Deployment, Heroku Deploy, Render, Railway, Koyeb, Glitch, Replit, Codespaces, Lord Joel, Baileys Bot" />
+  <meta name="author" content="Lord Joel" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#00d4ff" />
+  <meta name="color-scheme" content="dark" />
+
+  <!-- Web App / Mobile App Meta Tags -->
+  <meta name="application-name" content="JOEL XMD Deploy" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="JOEL XMD" />
+
+  <!-- Open Graph / Facebook / WhatsApp Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="JOEL XMD DEPLOYMENTS" />
+  <meta property="og:title" content="JOEL XMD BOT DEPLOYMENTS SITE" />
+  <meta property="og:description" content="One-click deployment hub for JOEL XMD Bot across Heroku, Render, Railway, Koyeb, Glitch, Replit & Codespaces. Powered by Lord Joel." />
+  <meta property="og:image" content="https://github.com/joeljamestech2.png" />
+
+  <!-- Twitter / X Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="JOEL XMD BOT DEPLOYMENTS SITE" />
+  <meta name="twitter:description" content="Deploy JOEL XMD Bot across top cloud platforms in seconds. Powered by Lord Joel." />
+  <meta name="twitter:image" content="https://github.com/joeljamestech2.png" />
+
+  <!-- Web Icon (Favicon) & App Icon (Apple Touch Icon + Manifest) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300d4ff'/%3E%3Cstop offset='100%25' stop-color='%237e00ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='%2305070d'/%3E%3Crect x='16' y='16' width='480' height='480' rx='96' fill='none' stroke='url(%23g)' stroke-width='16'/%3E%3Cpath d='M165 155v135c0 45-25 70-65 70-18 0-34-5-46-14l18-36c8 6 16 10 25 10 18 0 27-11 27-33V155h41zm84 0l49 77 49-77h47l-72 108 77 114h-48l-53-81-53 81h-47l76-114-72-108h47z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="shortcut icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300d4ff'/%3E%3Cstop offset='100%25' stop-color='%237e00ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='%2305070d'/%3E%3Crect x='16' y='16' width='480' height='480' rx='96' fill='none' stroke='url(%23g)' stroke-width='16'/%3E%3Cpath d='M165 155v135c0 45-25 70-65 70-18 0-34-5-46-14l18-36c8 6 16 10 25 10 18 0 27-11 27-33V155h41zm84 0l49 77 49-77h47l-72 108 77 114h-48l-53-81-53 81h-47l76-114-72-108h47z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link id="apple-touch-icon" rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300d4ff'/%3E%3Cstop offset='100%25' stop-color='%237e00ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='%2305070d'/%3E%3Cpath d='M165 155v135c0 45-25 70-65 70-18 0-34-5-46-14l18-36c8 6 16 10 25 10 18 0 27-11 27-33V155h41zm84 0l49 77 49-77h47l-72 108 77 114h-48l-53-81-53 81h-47l76-114-72-108h47z' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link id="pwa-manifest" rel="manifest" href="" />
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
   <style>
-    
-    :root {  
-      --primary: linear-gradient(135deg, #00d4ff, #7e00ff);  
-      --bg: #000000;  
-      --glass: rgba(255, 255, 255, 0.05);  
-      --text: #ffffff;  
-      --muted: #aaaaaa;  
-      --highlight: #00ffff;  
-      --radius: 16px;  
-      --blur: 12px;  
-      --transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);  
-      --glow: 0 0 15px rgba(0, 212, 255, 0.3);  
-    }  *, *::before, *::after {  
-  box-sizing: border-box;  
-  margin: 0;  
-  padding: 0;  
-}  
+    :root {
+      --primary: linear-gradient(135deg, #00d4ff, #7e00ff);
+      --bg: #03050a;
+      --glass: rgba(255, 255, 255, 0.05);
+      --text: #ffffff;
+      --muted: #aaaaaa;
+      --highlight: #00ffff;
+      --purple: #9d4edd;
+      --radius: 16px;
+      --blur: 12px;
+      --transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+      --glow: 0 0 18px rgba(0, 212, 255, 0.3);
+    }
 
-body {  
-  font-family: 'JetBrains Mono', monospace;  
-  background: var(--bg);  
-  color: var(--text);  
-  display: flex;  
-  flex-direction: column;  
-  min-height: 100vh;  
-  line-height: 1.6;  
-}  
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-header {  
-  display: flex;  
-  justify-content: space-between;  
-  align-items: center;  
-  padding: 1.5rem 3rem;  
-  background: var(--glass);  
-  backdrop-filter: blur(var(--blur));  
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);  
-  position: sticky;  
-  top: 0;  
-  z-index: 100;  
-}  
+    body {
+      font-family: 'JetBrains Mono', monospace;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(0, 212, 255, 0.08), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(126, 0, 255, 0.1), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
 
-.logo {  
-  font-family: 'Orbitron', sans-serif;  
-  font-size: 2rem;  
-  font-weight: 700;  
-  letter-spacing: 1px;  
-  background: var(--primary);  
-  -webkit-background-clip: text;  
-  -webkit-text-fill-color: transparent;  
-  text-shadow: var(--glow);  
-}  
+    /* Subtle cyber grid background */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+      background-size: 45px 45px;
+      pointer-events: none;
+      z-index: -1;
+    }
 
-.status {  
-  display: flex;  
-  gap: 1.5rem;  
-}  
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 3rem;
+      background: rgba(5, 8, 15, 0.75);
+      backdrop-filter: blur(var(--blur));
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      gap: 1rem;
+    }
 
-.status-item {  
-  background: rgba(0, 0, 0, 0.3);  
-  padding: 0.6rem 1.2rem;  
-  border-radius: 50px;  
-  display: flex;  
-  align-items: center;  
-  gap: 0.7rem;  
-  font-size: 0.9rem;  
-  border: 1px solid rgba(255, 255, 255, 0.1);  
-  transition: var(--transition);  
-}  
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
 
-.status-item:hover {  
-  background: rgba(0, 212, 255, 0.1);  
-  border-color: var(--highlight);  
-}  
+    .app-badge-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: rgba(0, 212, 255, 0.1);
+      border: 1px solid rgba(0, 212, 255, 0.4);
+      display: grid;
+      place-items: center;
+      font-family: 'Orbitron', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--highlight);
+      box-shadow: var(--glow);
+      flex-shrink: 0;
+    }
 
-.status-item i {  
-  color: var(--highlight);  
-}  
+    .logo {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      background: var(--primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: var(--glow);
+    }
 
-main {  
-  flex: 1;  
-  padding: 3rem;  
-  display: flex;  
-  flex-direction: column;  
-  align-items: center;  
-  gap: 2.5rem;  
-}  
+    .status {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      align-items: center;
+    }
 
-.tools {  
-  display: grid;  
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));  
-  gap: 2rem;  
-  width: 100%;  
-  max-width: 1200px;  
-}  
+    .status-item {
+      background: rgba(0, 0, 0, 0.45);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.85rem;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: var(--transition);
+      cursor: default;
+    }
 
-.tool {  
-  background: var(--glass);  
-  backdrop-filter: blur(var(--blur));  
-  border-radius: var(--radius);  
-  padding: 2rem;  
-  text-align: center;  
-  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);  
-  transition: var(--transition);  
-  cursor: pointer;  
-  border: 1px solid rgba(255, 255, 255, 0.05);  
-  position: relative;  
-  overflow: hidden;  
-}  
+    .status-item.clickable {
+      cursor: pointer;
+    }
 
-.tool::before {  
-  content: '';  
-  position: absolute;  
-  top: -50%;  
-  left: -50%;  
-  width: 200%;  
-  height: 200%;  
-  background: radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%);  
-  opacity: 0;  
-  transition: var(--transition);  
-}  
+    .status-item:hover {
+      background: rgba(0, 212, 255, 0.1);
+      border-color: var(--highlight);
+    }
 
-.tool:hover {  
-  transform: translateY(-8px);  
-  background: rgba(255, 255, 255, 0.08);  
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), var(--glow);  
-  border-color: rgba(0, 212, 255, 0.2);  
-}  
+    .status-item i {
+      color: var(--highlight);
+    }
 
-.tool:hover::before {  
-  opacity: 1;  
-}  
+    .dot-online {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #00ff88;
+      box-shadow: 0 0 8px #00ff88;
+      display: inline-block;
+    }
 
-.tool i {  
-  font-size: 2.5rem;  
-  margin-bottom: 1rem;  
-  display: block;  
-  background: var(--primary);  
-  -webkit-background-clip: text;  
-  -webkit-text-fill-color: transparent;  
-  transition: var(--transition);  
-}  
+    .dot-offline {
+      background: #ff4d6d;
+      box-shadow: 0 0 8px #ff4d6d;
+    }
 
-.tool h3 {  
-  font-family: 'Orbitron', sans-serif;  
-  font-weight: 600;  
-  margin-bottom: 0.5rem;  
-  letter-spacing: 1px;  
-}  
+    main {
+      flex: 1;
+      padding: 2.5rem 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2.2rem;
+    }
 
-.muted {  
-  color: var(--muted);  
-  font-size: 0.9rem;  
-}  
+    /* Hero & Quick Actions */
+    .hero {
+      text-align: center;
+      max-width: 900px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
 
-.note {  
-  font-size: 0.9rem;  
-  color: var(--muted);  
-  margin-top: 1rem;  
-  text-align: center;  
-  max-width: 800px;  
-  padding: 1rem;  
-  border-radius: var(--radius);  
-  background: rgba(0, 0, 0, 0.3);  
-  border: 1px solid rgba(255, 255, 255, 0.05);  
-}  
+    .hero-subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+      max-width: 680px;
+    }
 
-.note a {  
-  color: var(--highlight);  
-  text-decoration: none;  
-  font-weight: 600;  
-  transition: var(--transition);  
-}  
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-top: 0.4rem;
+    }
 
-.note a:hover {  
-  text-shadow: 0 0 10px var(--highlight);  
-}  
+    .btn-pill {
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(0, 212, 255, 0.45);
+      padding: 0.6rem 1.2rem;
+      border-radius: 50px;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.85rem;
+      font-family: 'JetBrains Mono', monospace;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      text-decoration: none;
+    }
 
-.music-player {  
-  width: 100%;  
-  max-width: 1000px;  
-  background: var(--glass);  
-  border-radius: var(--radius);  
-  padding: 2rem;  
-  backdrop-filter: blur(var(--blur));  
-  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);  
-  border: 1px solid rgba(255, 255, 255, 0.05);  
-}  
+    .btn-pill:hover {
+      background: rgba(0, 212, 255, 0.15);
+      border-color: var(--highlight);
+      box-shadow: var(--glow);
+      transform: translateY(-2px);
+    }
 
-.music-player h2 {  
-  font-family: 'Orbitron', sans-serif;  
-  margin-bottom: 1.5rem;  
-  letter-spacing: 1px;  
-  background: var(--primary);  
-  -webkit-background-clip: text;  
-  -webkit-text-fill-color: transparent;  
-  display: inline-block;  
-}  
+    .btn-pill.primary {
+      background: var(--primary);
+      border-color: transparent;
+      color: #ffffff;
+    }
 
-.track {  
-  display: flex;  
-  justify-content: space-between;  
-  align-items: center;  
-  background: rgba(0, 0, 0, 0.3);  
-  padding: 1.2rem;  
-  border-radius: var(--radius);  
-  margin-bottom: 1rem;  
-  border: 1px solid rgba(255, 255, 255, 0.05);  
-  transition: var(--transition);  
-}  
+    /* Filter Bar & Search */
+    .filter-bar {
+      width: 100%;
+      max-width: 1200px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      background: var(--glass);
+      backdrop-filter: blur(var(--blur));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+    }
 
-.track:hover {  
-  background: rgba(0, 0, 0, 0.4);  
-  border-color: rgba(0, 212, 255, 0.2);  
-}  
+    .tag-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
 
-.progress {  
-  width: 300px;  
-  height: 6px;  
-  background: rgba(255,255,255,0.1);  
-  border-radius: 3px;  
-  overflow: hidden;  
-  position: relative;  
-}  
+    .filter-tag {
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--muted);
+      padding: 0.4rem 0.9rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: var(--transition);
+      font-family: 'JetBrains Mono', monospace;
+    }
 
-.progress-fill {  
-  width: 0%;  
-  background: linear-gradient(90deg, #00d4ff, #7e00ff);  
-  height: 100%;  
-  transition: width 0.1s linear;  
-  position: relative;  
-}  
+    .filter-tag:hover,
+    .filter-tag.active {
+      color: #fff;
+      border-color: var(--highlight);
+      background: rgba(0, 212, 255, 0.15);
+      box-shadow: 0 0 12px rgba(0, 212, 255, 0.2);
+    }
 
-.progress-fill::after {  
-  content: '';  
-  position: absolute;  
-  right: 0;  
-  top: -2px;  
-  width: 10px;  
-  height: 10px;  
-  background: white;  
-  border-radius: 50%;  
-  transform: translateX(50%);  
-  opacity: 0;  
-  transition: opacity 0.2s;  
-}  
+    .search-box {
+      position: relative;
+      min-width: 230px;
+      flex: 0 1 280px;
+    }
 
-.track:hover .progress-fill::after {  
-  opacity: 1;  
-}  
+    .search-box i {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--highlight);
+      font-size: 0.85rem;
+    }
 
-button {  
-  background: rgba(0, 0, 0, 0.3);  
-  border: 1px solid var(--highlight);  
-  padding: 0.6rem 1.2rem;  
-  border-radius: 50px;  
-  color: white;  
-  cursor: pointer;  
-  font-weight: 600;  
-  font-family: 'JetBrains Mono', monospace;  
-  transition: var(--transition);  
-  display: flex;  
-  align-items: center;  
-  gap: 0.5rem;  
-}  
+    .search-box input {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 50px;
+      padding: 0.55rem 1rem 0.55rem 2.3rem;
+      color: #fff;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      outline: none;
+      transition: var(--transition);
+    }
 
-button:hover {  
-  background: rgba(0, 212, 255, 0.1);  
-  box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);  
-  transform: scale(1.05);  
-}  
+    .search-box input:focus {
+      border-color: var(--highlight);
+      box-shadow: 0 0 12px rgba(0, 212, 255, 0.2);
+    }
 
-.controls {  
-  display: flex;  
-  align-items: center;  
-  gap: 1.5rem;  
-}  
+    /* Tools Grid */
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.75rem;
+      width: 100%;
+      max-width: 1200px;
+    }
 
-.time {  
-  font-family: 'JetBrains Mono', monospace;  
-  font-size: 0.9rem;  
-  color: var(--muted);  
-  min-width: 50px;  
-  text-align: center;  
-}  
+    .tool {
+      background: var(--glass);
+      backdrop-filter: blur(var(--blur));
+      border-radius: var(--radius);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+      transition: var(--transition);
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
 
-@media (max-width: 768px) {  
-  header {  
-    padding: 1rem 1.5rem;  
-    flex-direction: column;  
-    gap: 1rem;  
-  }  
-    
-  main {  
-    padding: 1.5rem;  
-  }  
-    
-  .tools {  
-    grid-template-columns: 1fr;  
-  }  
-    
-  .track {  
-    flex-direction: column;  
-    gap: 1rem;  
-    text-align: center;  
-  }  
-    
-  .progress {  
-    width: 100%;  
-  }  
-    
-  .controls {  
-    width: 100%;  
-    justify-content: space-between;  
-  }  
-  }
-  
+    .tool::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(0, 212, 255, 0.12) 0%, transparent 70%);
+      opacity: 0;
+      transition: var(--transition);
+      pointer-events: none;
+    }
+
+    .tool:hover {
+      transform: translateY(-8px);
+      background: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), var(--glow);
+      border-color: rgba(0, 212, 255, 0.3);
+    }
+
+    .tool:hover::before {
+      opacity: 1;
+    }
+
+    .tool i {
+      font-size: 2.6rem;
+      margin-bottom: 1rem;
+      display: block;
+      background: var(--primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      transition: var(--transition);
+    }
+
+    /* Custom Font Awesome-style Heroku Icon (.fa.fa-heroku) */
+    .fa.fa-heroku {
+      display: inline-block !important;
+      width: 2.6rem;
+      height: 2.6rem;
+      margin-bottom: 1rem;
+      background: var(--primary) !important;
+      -webkit-background-clip: border-box !important;
+      -webkit-text-fill-color: initial !important;
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 284.4'%3E%3Cpath d='M230 0c14 0 26 11 26 25v234c0 14-11 25-25 25H26c-14 0-26-11-26-25V26C0 12 11 0 25 0h1zm0 14H26c-7 0-12 5-12 11v234c0 6 5 11 11 11h205c7 0 12-5 12-11V26c0-7-5-12-12-12zM64 185l32 28-32 29zM92 43v80c15-4 34-9 54-9 17 0 28 7 34 12 12 13 12 28 12 30v86h-28v-85c-1-7-4-15-18-15-29 0-61 14-62 15l-20 9V43zm100 0c-2 16-8 31-21 46h-29c11-15 18-30 22-46z'/%3E%3C/svg%3E") center / contain no-repeat;
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 284.4'%3E%3Cpath d='M230 0c14 0 26 11 26 25v234c0 14-11 25-25 25H26c-14 0-26-11-26-25V26C0 12 11 0 25 0h1zm0 14H26c-7 0-12 5-12 11v234c0 6 5 11 11 11h205c7 0 12-5 12-11V26c0-7-5-12-12-12zM64 185l32 28-32 29zM92 43v80c15-4 34-9 54-9 17 0 28 7 34 12 12 13 12 28 12 30v86h-28v-85c-1-7-4-15-18-15-29 0-61 14-62 15l-20 9V43zm100 0c-2 16-8 31-21 46h-29c11-15 18-30 22-46z'/%3E%3C/svg%3E") center / contain no-repeat;
+    }
+
+    .tool h3 {
+      font-family: 'Orbitron', sans-serif;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      letter-spacing: 1px;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* Card Tags */
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.4rem;
+      margin-top: 1rem;
+    }
+
+    .tag-chip {
+      font-size: 0.72rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 50px;
+      background: rgba(0, 212, 255, 0.08);
+      border: 1px solid rgba(0, 212, 255, 0.25);
+      color: var(--highlight);
+    }
+
+    .tag-chip.alt {
+      background: rgba(126, 0, 255, 0.12);
+      border-color: rgba(157, 78, 221, 0.35);
+      color: #d8b4fe;
+    }
+
+    .note {
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+      max-width: 900px;
+      width: 100%;
+      padding: 1rem 1.5rem;
+      border-radius: var(--radius);
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .note a {
+      color: var(--highlight);
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .note a:hover {
+      text-shadow: 0 0 10px var(--highlight);
+    }
+
+    /* Music Player */
+    .music-player {
+      width: 100%;
+      max-width: 1000px;
+      background: var(--glass);
+      border-radius: var(--radius);
+      padding: 1.8rem 2rem;
+      backdrop-filter: blur(var(--blur));
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .music-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.2rem;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .music-player h2 {
+      font-family: 'Orbitron', sans-serif;
+      letter-spacing: 1px;
+      background: var(--primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+      font-size: 1.25rem;
+    }
+
+    .track {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.35);
+      padding: 1.2rem;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: var(--transition);
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .track:hover {
+      background: rgba(0, 0, 0, 0.45);
+      border-color: rgba(0, 212, 255, 0.25);
+    }
+
+    .progress {
+      width: 260px;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .progress-fill {
+      width: 0%;
+      background: linear-gradient(90deg, #00d4ff, #7e00ff);
+      height: 100%;
+      transition: width 0.1s linear;
+    }
+
+    button {
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--highlight);
+      padding: 0.55rem 1.1rem;
+      border-radius: 50px;
+      color: white;
+      cursor: pointer;
+      font-weight: 600;
+      font-family: 'JetBrains Mono', monospace;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    button:hover {
+      background: rgba(0, 212, 255, 0.12);
+      box-shadow: 0 0 15px rgba(0, 212, 255, 0.25);
+      transform: scale(1.03);
+    }
+
+    .icon-btn {
+      padding: 0.55rem 0.8rem;
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .icon-btn.active {
+      border-color: var(--highlight);
+      color: var(--highlight);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .time {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      color: var(--muted);
+      min-width: 90px;
+      text-align: center;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(8px);
+      display: none;
+      place-items: center;
+      z-index: 1000;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.open {
+      display: grid;
+    }
+
+    .modal {
+      background: #0a0f1c;
+      border: 1px solid rgba(0, 212, 255, 0.35);
+      border-radius: var(--radius);
+      max-width: 580px;
+      width: 100%;
+      padding: 2rem;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7), var(--glow);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.2rem;
+    }
+
+    .modal-head h3 {
+      font-family: 'Orbitron', sans-serif;
+      background: var(--primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .modal-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .modal-steps li {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 0.85rem 1rem;
+      border-radius: 12px;
+      font-size: 0.86rem;
+    }
+
+    .modal-steps strong {
+      color: var(--highlight);
+    }
+
+    .code-box {
+      background: #04070e;
+      border: 1px solid rgba(0, 212, 255, 0.25);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      font-size: 0.8rem;
+      color: #a5f3fc;
+      overflow-x: auto;
+      margin-bottom: 1rem;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: rgba(10, 15, 28, 0.95);
+      border: 1px solid var(--highlight);
+      color: #fff;
+      padding: 0.75rem 1.2rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      box-shadow: var(--glow);
+      transform: translateY(100px);
+      opacity: 0;
+      transition: var(--transition);
+      z-index: 1200;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.4rem 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--muted);
+      font-size: 0.82rem;
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 1rem 1.25rem;
+        flex-direction: column;
+      }
+
+      .logo {
+        font-size: 1.3rem;
+      }
+
+      main {
+        padding: 1.5rem 1.25rem;
+      }
+
+      .tools {
+        grid-template-columns: 1fr;
+      }
+
+      .track {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .progress {
+        width: 100%;
+      }
+
+      .controls {
+        width: 100%;
+        justify-content: center;
+      }
+    }
   </style>
-</head>  
-<body>  
-  <header>  
-    <div class="logo">DEPLOY JOEL XMD ON</div>  
-    <div class="status">  
-      <div class="status-item"><i class="fas fa-bolt"></i> <span id="battery">--%</span></div>  
-      <div class="status-item"><i class="fas fa-wifi"></i> <span id="ip">Loading...</span></div>  
-    </div>  
-  </header>  
+</head>
+<body>
+  <header>
+    <div class="brand-wrap">
+      <div class="app-badge-icon" title="JOEL XMD Web App">JX</div>
+      <div class="logo">DEPLOY JOEL XMD ON</div>
+    </div>
 
-  <main>  
-    <div class="tools">  
-      <div class="tool" onclick="window.open('https://dashboard.heroku.com/new?template=https://github.com/joeljamestech2/JOEL-XMD/tree/main')">  
-        <i class="fab fa-code"></i>  
-        <h3>HEROKU</h3>  
-        <p class="muted">Deploy on Heroku</p>  
-      </div>  
-      <div class="tool" onclick="window.open('https://dashboard.render.com/web/new')">  
-        <i class="fas fa-server"></i>  
-        <h3>RENDER</h3>  
-        <p class="muted">Deploy on Render</p>  
-      </div>  
-      <div class="tool" onclick="window.open('https://glitch.com/signup')">  
-        <i class="fas fa-bolt"></i>  
-        <h3>GLITCH</h3>  
-        <p class="muted">Deploy on Glitch</p>  
-      </div>  
-      <div class="tool" onclick="window.open('https://railway.app/new')">  
-        <i class="fas fa-train"></i>  
-        <h3>RAILWAY</h3>  
-        <p class="muted">Deploy on Railway</p>  
-      </div>  
-      <div class="tool" onclick="window.open('https://github.com/codespaces/new')">  
-        <i class="fas fa-code"></i>  
-        <h3>CODESPACES</h3>  
-        <p class="muted">Codespace deployments</p>  
-      </div> 
-      <div class="tool" onclick="window.open('https://repl.it/github/joeljamestech/JOEL-MD')">  
-        <i class="fas fa-terminal"></i>  
-        <h3>REPLIT</h3>  
-        <p class="muted">Run on Replit</p>  
-      </div>  
-    </div>  
+    <div class="status">
+      <div class="status-item" title="Network Status">
+        <span class="dot-online" id="net-dot"></span>
+        <span id="net-text">Online</span>
+      </div>
+      <div class="status-item" title="Device Battery">
+        <i class="fas fa-bolt"></i> <span id="battery">--%</span>
+      </div>
+      <div class="status-item clickable" onclick="toggleIP()" title="Click to Hide/Show IP">
+        <i class="fas fa-wifi"></i> <span id="ip">Loading...</span>
+      </div>
+      <div class="status-item" title="Local Time">
+        <i class="far fa-clock"></i> <span id="clock">--:--:--</span>
+      </div>
+    </div>
+  </header>
 
-    <div class="note">  
-      If you encounter any issues, please contact the developer for support.  
-    </div>  
+  <main>
+    <!-- Hero & Quick Actions -->
+    <section class="hero">
+      <p class="hero-subtitle">
+        Fast, multi-cloud deployment hub for <strong>JOEL XMD</strong>. Pick a platform below, filter by tag, or copy the repository link.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-pill primary" href="https://github.com/joeljamestech2/JOEL-XMD" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i> GitHub Repo
+        </a>
+        <a class="btn-pill" href="https://github.com/joeljamestech2/JOEL-XMD/fork" target="_blank" rel="noopener">
+          <i class="fas fa-code-branch"></i> Fork Repo
+        </a>
+        <button class="btn-pill" onclick="copyText('https://github.com/joeljamestech2/JOEL-XMD', 'Repository URL copied!')">
+          <i class="far fa-copy"></i> Copy Repo URL
+        </button>
+        <button class="btn-pill" onclick="openModal('guide-modal')">
+          <i class="fas fa-book-open"></i> Deploy Guide
+        </button>
+      </div>
+    </section>
 
-    <div class="music-player">  
-      <h2>NOW PLAYING</h2>  
-      <div class="track">  
-        <div>  
-          <strong>JOEL XMD MUSIC</strong>  
-          <div class="muted">by lord joel</div>  
-        </div>  
-        <div class="controls">  
-          <button onclick="togglePlay('audio1')"><i class="fas fa-pause"></i> PAUSE</button>  
-          <div class="progress"><div class="progress-fill" id="progress1"></div></div>  
-          <span class="time" id="time1">0:00</span>  
-        </div>  
-        <audio id="audio1" src="joel.mp3" autoplay></audio>  
-      </div>  
-    </div>  
-  </main>  
+    <!-- Tag Filters & Search -->
+    <section class="filter-bar">
+      <div class="tag-filters">
+        <button class="filter-tag active" data-filter="all">All Platforms</button>
+        <button class="filter-tag" data-filter="paas">Cloud PaaS</button>
+        <button class="filter-tag" data-filter="free">Free Tier</button>
+        <button class="filter-tag" data-filter="ide">Cloud IDE</button>
+        <button class="filter-tag" data-filter="container">Docker / VPS</button>
+      </div>
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" id="platform-search" placeholder="Search platform..." aria-label="Search platform" />
+      </div>
+    </section>
 
-  <script>  
-    document.addEventListener('DOMContentLoaded', () => {  
-      document.body.style.opacity = '0';  
-      setTimeout(() => {  
-        document.body.style.transition = 'opacity 0.5s ease';  
-        document.body.style.opacity = '1';  
-      }, 100);  
-    });  
+    <!-- Deployment Platforms -->
+    <div class="tools" id="tools-grid">
+      <div class="tool" data-tags="paas" data-name="heroku" onclick="window.open('https://dashboard.heroku.com/new?template=https://github.com/joeljamestech2/JOEL-XMD/tree/main', '_blank')">
+        <i class="fa fa-heroku"></i>
+        <h3>HEROKU</h3>
+        <p class="muted">One-click deploy on Heroku</p>
+        <div class="card-tags">
+          <span class="tag-chip">One-Click</span>
+          <span class="tag-chip alt">Cloud PaaS</span>
+        </div>
+      </div>
 
-    const updateTime = () => {  
-      const update = () => {  
-        const now = new Date();  
-        const timeStr = now.toLocaleTimeString('en-US', { hour12: false });  
-        document.title = `LORD JOEL ft AMXMAI | ${timeStr}`;  
-      };  
-      update();  
-      setInterval(update, 1000);  
-    };  
+      <div class="tool" data-tags="paas free" data-name="render" onclick="window.open('https://dashboard.render.com/web/new', '_blank')">
+        <i class="fas fa-server"></i>
+        <h3>RENDER</h3>
+        <p class="muted">Deploy web service on Render</p>
+        <div class="card-tags">
+          <span class="tag-chip">Free Tier</span>
+          <span class="tag-chip alt">Auto-Deploy</span>
+        </div>
+      </div>
 
-    const updateBattery = async () => {  
-      if (navigator.getBattery) {  
-        try {  
-          const battery = await navigator.getBattery();  
-          const setBattery = () => {  
-            const batteryPercent = Math.round(battery.level * 100);  
-            const batteryElement = document.getElementById('battery');  
-            batteryElement.innerText = `${batteryPercent}%`;  
-            let batteryIcon = 'fa-bolt';  
-            if (batteryPercent <= 20) batteryIcon = 'fa-battery-quarter';  
-            else if (batteryPercent <= 50) batteryIcon = 'fa-battery-half';  
-            else if (batteryPercent <= 80) batteryIcon = 'fa-battery-three-quarters';  
-            else batteryIcon = 'fa-battery-full';  
-            batteryElement.previousElementSibling.className = `fas ${batteryIcon}`;  
-          };  
-          battery.addEventListener('levelchange', setBattery);  
-          battery.addEventListener('chargingchange', setBattery);  
-          setBattery();  
-        } catch (error) {  
-          console.error('Battery API error:', error);  
-        }  
-      }  
-    };  
+      <div class="tool" data-tags="paas free ide" data-name="glitch" onclick="window.open('https://glitch.com/signup', '_blank')">
+        <i class="fas fa-bolt"></i>
+        <h3>GLITCH</h3>
+        <p class="muted">Deploy & edit live on Glitch</p>
+        <div class="card-tags">
+          <span class="tag-chip">Free Tier</span>
+          <span class="tag-chip alt">Instant</span>
+        </div>
+      </div>
 
-    const togglePlay = (id) => {  
-      const audio = document.getElementById(id);  
-      const progress = document.getElementById('progress1');  
-      const time = document.getElementById('time1');  
-      const button = document.querySelector(`button[onclick*="${id}"]`);  
+      <div class="tool" data-tags="paas free container" data-name="railway" onclick="window.open('https://railway.app/new', '_blank')">
+        <i class="fas fa-train"></i>
+        <h3>RAILWAY</h3>
+        <p class="muted">Deploy container on Railway</p>
+        <div class="card-tags">
+          <span class="tag-chip">Fast Build</span>
+          <span class="tag-chip alt">Cloud PaaS</span>
+        </div>
+      </div>
 
-      if (audio.paused) {  
-        audio.play();  
-        button.innerHTML = '<i class="fas fa-pause"></i> PAUSE';  
-        audio.ontimeupdate = () => {  
-          const percent = (audio.currentTime / audio.duration) * 100;  
-          progress.style.width = percent + '%';  
-          const minutes = Math.floor(audio.currentTime / 60);  
-          const seconds = Math.floor(audio.currentTime % 60);  
-          time.textContent = `${minutes}:${String(seconds).padStart(2, '0')}`;  
-        };  
-        audio.onended = () => {  
-          progress.style.width = '0%';  
-          time.textContent = '0:00';  
-          button.innerHTML = '<i class="fas fa-play"></i> PLAY';  
-        };  
-      } else {  
-        audio.pause();  
-        button.innerHTML = '<i class="fas fa-play"></i> PLAY';  
-      }  
-    };  
+      <div class="tool" data-tags="paas free container" data-name="koyeb" onclick="window.open('https://app.koyeb.com/apps/new', '_blank')">
+        <i class="fas fa-cloud"></i>
+        <h3>KOYEB</h3>
+        <p class="muted">Serverless deploy on Koyeb</p>
+        <div class="card-tags">
+          <span class="tag-chip">Free Tier</span>
+          <span class="tag-chip alt">24/7 Uptime</span>
+        </div>
+      </div>
 
-    const fetchIP = async () => {  
-      try {  
-        const res = await fetch('https://api.ipify.org?format=json');  
-        const data = await res.json();  
-        document.getElementById('ip').textContent = data.ip;  
-      } catch {  
-        document.getElementById('ip').textContent = 'Offline';  
-      }  
-    };  
+      <div class="tool" data-tags="ide free" data-name="codespaces github" onclick="window.open('https://github.com/codespaces/new', '_blank')">
+        <i class="fab fa-github"></i>
+        <h3>CODESPACES</h3>
+        <p class="muted">GitHub Codespace deployment</p>
+        <div class="card-tags">
+          <span class="tag-chip">Cloud IDE</span>
+          <span class="tag-chip alt">VS Code</span>
+        </div>
+      </div>
 
-    const setupToolHover = () => {  
-      const tools = document.querySelectorAll('.tool');  
-      tools.forEach(tool => {  
-        tool.addEventListener('mouseenter', () => {  
-          tool.style.transform = 'translateY(-8px)';  
-        });  
-        tool.addEventListener('mouseleave', () => {  
-          tool.style.transform = 'translateY(0)';  
-        });  
-      });  
-    };  
+      <div class="tool" data-tags="ide free" data-name="replit" onclick="window.open('https://repl.it/github/joeljamestech/JOEL-MD', '_blank')">
+        <i class="fas fa-terminal"></i>
+        <h3>REPLIT</h3>
+        <p class="muted">Run directly on Replit</p>
+        <div class="card-tags">
+          <span class="tag-chip">Cloud IDE</span>
+          <span class="tag-chip alt">Node.js</span>
+        </div>
+      </div>
 
-    const autoPlayAudio = () => {
+      <div class="tool" data-tags="container" data-name="vps docker ubuntu" onclick="openModal('vps-modal')">
+        <i class="fab fa-docker"></i>
+        <h3>VPS / DOCKER</h3>
+        <p class="muted">Self-host on Ubuntu or Docker</p>
+        <div class="card-tags">
+          <span class="tag-chip">24/7 Control</span>
+          <span class="tag-chip alt">CLI Setup</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      <i class="fas fa-circle-info" style="color: var(--highlight); margin-right: 6px;"></i>
+      Tip: Always <strong>Fork</strong> the repository first before deploying. If you encounter any issues, contact
+      <a href="https://github.com/joeljamestech2" target="_blank" rel="noopener">Lord Joel</a> for support.
+    </div>
+
+    <!-- Music Player -->
+    <div class="music-player">
+      <div class="music-header">
+        <h2><i class="fas fa-music"></i> NOW PLAYING</h2>
+        <span class="tag-chip">Audio Visualizer Ready</span>
+      </div>
+      <div class="track">
+        <div>
+          <strong>JOEL XMD MUSIC</strong>
+          <div class="muted">by lord joel</div>
+        </div>
+        <div class="controls">
+          <button id="play-btn" onclick="togglePlay('audio1')"><i class="fas fa-play"></i> PLAY</button>
+          <div class="progress" id="progress-bar" title="Click to seek">
+            <div class="progress-fill" id="progress1"></div>
+          </div>
+          <span class="time" id="time1">0:00 / 0:00</span>
+          <button class="icon-btn" id="loop-btn" onclick="toggleLoop('audio1')" title="Toggle Loop">
+            <i class="fas fa-repeat"></i>
+          </button>
+          <button class="icon-btn" id="mute-btn" onclick="toggleMute('audio1')" title="Mute / Unmute">
+            <i class="fas fa-volume-high"></i>
+          </button>
+        </div>
+        <audio id="audio1" src="joel.mp3" autoplay></audio>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> <strong>JOEL XMD</strong> &mdash; Powered by <strong>Lord Joel</strong> | Tags: #WhatsAppBot #NodeJS #CloudDeploy
+  </footer>
+
+  <!-- Deploy Guide Modal -->
+  <div class="modal-backdrop" id="guide-modal" onclick="closeModalOnBackdrop(event, 'guide-modal')">
+    <div class="modal">
+      <div class="modal-head">
+        <h3><i class="fas fa-rocket"></i> QUICK DEPLOY GUIDE</h3>
+        <button class="icon-btn" onclick="closeModal('guide-modal')"><i class="fas fa-times"></i></button>
+      </div>
+      <ul class="modal-steps">
+        <li><strong>Step 1 — Fork Repo:</strong> Click <em>Fork Repo</em> above so you have your own copy of <code>JOEL-XMD</code>.</li>
+        <li><strong>Step 2 — Session ID:</strong> Generate your WhatsApp Session ID and keep it ready.</li>
+        <li><strong>Step 3 — Pick Platform:</strong> Choose Heroku, Render, Railway, or Koyeb from the cards.</li>
+        <li><strong>Step 4 — Set Env Vars:</strong> Add <code>SESSION_ID</code>, <code>OWNER_NUMBER</code>, and <code>PREFIX</code>, then hit Deploy!</li>
+      </ul>
+      <button class="btn-pill primary" onclick="closeModal('guide-modal')">Got It</button>
+    </div>
+  </div>
+
+  <!-- VPS / Docker Modal -->
+  <div class="modal-backdrop" id="vps-modal" onclick="closeModalOnBackdrop(event, 'vps-modal')">
+    <div class="modal">
+      <div class="modal-head">
+        <h3><i class="fab fa-docker"></i> VPS / UBUNTU SETUP</h3>
+        <button class="icon-btn" onclick="closeModal('vps-modal')"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="code-box" id="vps-cmd">git clone https://github.com/joeljamestech2/JOEL-XMD.git && cd JOEL-XMD && npm install && npm start</div>
+      <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+        <button class="btn-pill primary" onclick="copyText(document.getElementById('vps-cmd').textContent, 'VPS command copied!')">
+          <i class="far fa-copy"></i> Copy Command
+        </button>
+        <button class="btn-pill" onclick="closeModal('vps-modal')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle" style="color: var(--highlight);"></i>
+    <span id="toast-msg">Copied!</span>
+  </div>
+
+  <script>
+    // Dynamic PWA Manifest registration (enables app install & icon metadata)
+    const registerManifest = () => {
+      const iconSvg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300d4ff'/%3E%3Cstop offset='100%25' stop-color='%237e00ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='%2305070d'/%3E%3Cpath d='M165 155v135c0 45-25 70-65 70-18 0-34-5-46-14l18-36c8 6 16 10 25 10 18 0 27-11 27-33V155h41zm84 0l49 77 49-77h47l-72 108 77 114h-48l-53-81-53 81h-47l76-114-72-108h47z' fill='url(%23g)'/%3E%3C/svg%3E";
+      const manifest = {
+        name: "JOEL XMD BOT DEPLOYMENTS",
+        short_name: "JOEL XMD",
+        description: "Multi-cloud deployment hub for JOEL XMD Bot",
+        start_url: ".",
+        display: "standalone",
+        background_color: "#03050a",
+        theme_color: "#00d4ff",
+        icons: [
+          { src: iconSvg, sizes: "192x192", type: "image/svg+xml", purpose: "any maskable" },
+          { src: iconSvg, sizes: "512x512", type: "image/svg+xml", purpose: "any maskable" }
+        ]
+      };
+      const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+      const manifestEl = document.getElementById('pwa-manifest');
+      if (manifestEl) manifestEl.setAttribute('href', URL.createObjectURL(blob));
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.style.opacity = '0';
+      setTimeout(() => {
+        document.body.style.transition = 'opacity 0.5s ease';
+        document.body.style.opacity = '1';
+      }, 80);
+      document.getElementById('year').textContent = new Date().getFullYear();
+      registerManifest();
+    });
+
+    // Clock & Title
+    const updateTime = () => {
+      const update = () => {
+        const now = new Date();
+        const timeStr = now.toLocaleTimeString('en-US', { hour12: false });
+        document.title = `LORD JOEL ft AMXMAI | ${timeStr}`;
+        const clockEl = document.getElementById('clock');
+        if (clockEl) clockEl.textContent = timeStr;
+      };
+      update();
+      setInterval(update, 1000);
+    };
+
+    // Battery API
+    const updateBattery = async () => {
+      if (navigator.getBattery) {
+        try {
+          const battery = await navigator.getBattery();
+          const setBattery = () => {
+            const batteryPercent = Math.round(battery.level * 100);
+            const batteryElement = document.getElementById('battery');
+            batteryElement.innerText = `${batteryPercent}%${battery.charging ? ' ⚡' : ''}`;
+            let batteryIcon = 'fa-bolt';
+            if (batteryPercent <= 20) batteryIcon = 'fa-battery-quarter';
+            else if (batteryPercent <= 50) batteryIcon = 'fa-battery-half';
+            else if (batteryPercent <= 80) batteryIcon = 'fa-battery-three-quarters';
+            else batteryIcon = 'fa-battery-full';
+            batteryElement.previousElementSibling.className = `fas ${batteryIcon}`;
+          };
+          battery.addEventListener('levelchange', setBattery);
+          battery.addEventListener('chargingchange', setBattery);
+          setBattery();
+        } catch (error) {
+          console.error('Battery API error:', error);
+        }
+      }
+    };
+
+    // IP Fetch & Privacy Toggle
+    let realIP = 'Loading...';
+    let ipHidden = false;
+
+    const fetchIP = async () => {
+      try {
+        const res = await fetch('https://api.ipify.org?format=json');
+        const data = await res.json();
+        realIP = data.ip;
+        document.getElementById('ip').textContent = realIP;
+      } catch {
+        realIP = 'Offline';
+        document.getElementById('ip').textContent = 'Offline';
+      }
+    };
+
+    const toggleIP = () => {
+      ipHidden = !ipHidden;
+      document.getElementById('ip').textContent = ipHidden ? '•••.•••.•••.•••' : realIP;
+      showToast(ipHidden ? 'IP Address hidden' : 'IP Address visible');
+    };
+
+    // Network Status
+    const setupNetworkStatus = () => {
+      const updateNet = () => {
+        const dot = document.getElementById('net-dot');
+        const text = document.getElementById('net-text');
+        if (navigator.onLine) {
+          dot.classList.remove('dot-offline');
+          text.textContent = 'Online';
+        } else {
+          dot.classList.add('dot-offline');
+          text.textContent = 'Offline';
+        }
+      };
+      window.addEventListener('online', updateNet);
+      window.addEventListener('offline', updateNet);
+      updateNet();
+    };
+
+    // Tag Filtering & Platform Search
+    const setupFilters = () => {
+      const filterButtons = document.querySelectorAll('.filter-tag');
+      const searchInput = document.getElementById('platform-search');
+      const cards = document.querySelectorAll('.tool');
+      let currentTag = 'all';
+
+      const applyFilters = () => {
+        const query = searchInput.value.trim().toLowerCase();
+        cards.forEach(card => {
+          const tags = card.dataset.tags || '';
+          const name = (card.dataset.name || card.innerText).toLowerCase();
+          const matchesTag = currentTag === 'all' || tags.includes(currentTag);
+          const matchesQuery = !query || name.includes(query);
+          card.style.display = matchesTag && matchesQuery ? 'flex' : 'none';
+        });
+      };
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentTag = btn.dataset.filter;
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+    };
+
+    // Music Player Logic
+    const formatTime = (sec) => {
+      if (!sec || isNaN(sec)) return '0:00';
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${m}:${String(s).padStart(2, '0')}`;
+    };
+
+    const setupAudioPlayer = () => {
       const audio = document.getElementById('audio1');
-      audio.play().catch(err => {
-        console.warn('Autoplay failed:', err);
+      const progress = document.getElementById('progress1');
+      const progressBar = document.getElementById('progress-bar');
+      const time = document.getElementById('time1');
+      const playBtn = document.getElementById('play-btn');
+
+      audio.addEventListener('play', () => {
+        playBtn.innerHTML = '<i class="fas fa-pause"></i> PAUSE';
+      });
+
+      audio.addEventListener('pause', () => {
+        playBtn.innerHTML = '<i class="fas fa-play"></i> PLAY';
+      });
+
+      audio.addEventListener('timeupdate', () => {
+        const percent = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
+        progress.style.width = `${percent}%`;
+        time.textContent = `${formatTime(audio.currentTime)} / ${formatTime(audio.duration)}`;
+      });
+
+      audio.addEventListener('ended', () => {
+        progress.style.width = '0%';
+        playBtn.innerHTML = '<i class="fas fa-play"></i> PLAY';
+      });
+
+      progressBar.addEventListener('click', (e) => {
+        if (!audio.duration) return;
+        const rect = progressBar.getBoundingClientRect();
+        const ratio = (e.clientX - rect.left) / rect.width;
+        audio.currentTime = ratio * audio.duration;
+      });
+
+      audio.play().catch(() => {
+        playBtn.innerHTML = '<i class="fas fa-play"></i> PLAY';
       });
     };
 
-    const init = () => {  
-      updateTime();  
-      updateBattery();  
-      fetchIP();  
-      setupToolHover();  
-      autoPlayAudio();  
-    };  
+    const togglePlay = (id) => {
+      const audio = document.getElementById(id);
+      if (audio.paused) audio.play();
+      else audio.pause();
+    };
 
-    window.addEventListener('load', init);  
-  </script>  
-</body>  
-</html>
+    const toggleLoop = (id) => {
+      const audio = document.getElementById(id);
+      const btn = document.getElementById('loop-btn');
+      audio.loop = !audio.loop;
+      btn.classList.toggle('active', audio.loop);
+      showToast(audio.loop ? 'Loop enabled' : 'Loop disabled');
+    };
+
+    const toggleMute = (id) => {
+      const audio = document.getElementById(id);
+      const btn = document.getElementById('mute-btn');
+      audio.muted = !audio.muted;
+      btn.innerHTML = audio.muted ? '<i class="fas fa-volume-xmark"></i>' : '<i class="fas fa-volume-high"></i>';
+      btn.classList.toggle('active', audio.muted);
+    };
+
+    // Modals & Toast
+    const openModal = (id) => document.getElementById(id).classList.add('open');
+    const closeModal = (id) => document.getElementById(id).classList.remove('open');
+    const closeModalOnBackdrop = (e, id) => {
+      if (e.target.id === id) closeModal(id);
+    };
+
+    let toastTimer;
+    const showToast = (msg) => {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2500);
+    };
+
+    const copyText = async (text, message) => {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(message || 'Copied to clipboard!');
+      } catch {
+        showToast('Copy failed — please copy manually');
+      }
+    };
+
+    const init = () => {
+      updateTime();
+      updateBattery();
+      fetchIP();
+      setupNetworkStatus();
+      setupFilters();
+      setupAudioPlayer();
+    };
+
+    window.addEventListener('load', init);
+  </script>
+</body>
+  </html>
